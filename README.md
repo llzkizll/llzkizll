@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/llzkizll?tab=repositories"><img src="./assets/github.png" height="34" alt="Browse my GitHub repositories"></a>
   &nbsp;
-  <img src="./assets/discord.png" height="34" alt="Discord · v95j">
+  <a href="https://discord.gg/R7vB87yp"><img src="./assets/discord.png" height="34" alt="Discord · v95j"></a>
 </p>
 
 ## Projects
